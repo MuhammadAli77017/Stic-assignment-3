@@ -1,1 +1,0 @@
-# Stic-assignment-3
